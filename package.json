@@ -1,0 +1,30 @@
+{
+  "name": "backend-i-entrega-final",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de productos y carritos con MongoDB",
+  "main": "src/app.js",
+  "scripts": {
+    "dev": "nodemon --exec \"node -r dotenv/config\" src/app.js",
+    "start": "node -r dotenv/config src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecommerce",
+    "mongodb",
+    "express",
+    "handlebars"
+  ],
+  "author": "Alejo Jeremias Marquez",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^5.1.0",
+    "express-handlebars": "^7.1.2",
+    "mongoose": "^8.0.0",
+    "mongoose-paginate-v2": "^1.7.4"
+  }
+}
